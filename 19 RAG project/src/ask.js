@@ -1,10 +1,9 @@
 import { getLlmResponse } from "./llm.js";
 import { getVectorStore } from "./pinecone.js";
 
-const question =
-  "Who approves work-from-home requests?"
+const question = 
+    "Who approves work-from-home requests?";
 
-  
 const vectorStore = await getVectorStore();
 
 const result = await vectorStore.similaritySearch(question, 3);

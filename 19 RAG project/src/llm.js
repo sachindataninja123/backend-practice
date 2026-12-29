@@ -11,5 +11,5 @@ const llm = new ChatGroq({
 
 export const getLlmResponse = async (prompt) => {
   const aiMsg = await llm.invoke(prompt);
-  return aiMsg;
+  return aiMsg.content;
 };
